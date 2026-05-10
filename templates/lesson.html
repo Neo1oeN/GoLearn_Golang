@@ -1,0 +1,13 @@
+{{template "layout.html" .}}
+{{define "content"}}
+<section>
+    <h1>Lesson: {{.Title}}</h1>
+    <div id="lesson-content">
+        <!-- Infographic will be loaded here -->
+        <img src="/static/img/{{.Image}}" alt="Infographic for {{.Title}}" class="infographic">
+    </div>
+    <div class="description">
+        <p>This is where the detailed explanation of {{.Title}} would go.</p>
+    </div>
+</section>
+{{end}}

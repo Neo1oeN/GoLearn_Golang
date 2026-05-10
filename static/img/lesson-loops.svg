@@ -1,0 +1,12 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#fff9c4" />
+  <text x="20" y="40" font-family="Arial" font-size="20" fill="#fbc02d">The Only Loop: FOR</text>
+  
+  <rect x="20" y="60" width="200" height="100" rx="10" fill="#fff" stroke="#fbc02d" />
+  <text x="30" y="90" font-family="Courier New" font-size="14">for i := 0; i < 10; i++ {</text>
+  <text x="50" y="115" font-family="Courier New" font-size="14">fmt.Println(i)</text>
+  <text x="30" y="140" font-family="Courier New" font-size="14">}</text>
+  
+  <circle cx="320" cy="110" r="40" fill="none" stroke="#fbc02d" stroke-width="4" stroke-dasharray="10,5" />
+  <text x="305" y="115" font-family="Arial" font-size="12" fill="#fbc02d">REPEAT</text>
+</svg>
